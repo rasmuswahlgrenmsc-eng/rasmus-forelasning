@@ -146,7 +146,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // --- BOOKING FORM SUMMIT ANIMATION ---
+  // --- BOOKING FORM SUBMIT TO EMAIL ---
   const bookingForm = document.getElementById('bookingForm');
   const successMessage = document.getElementById('successMessage');
   const btnResetForm = document.getElementById('btnResetForm');
@@ -162,13 +162,53 @@ document.addEventListener('DOMContentLoaded', () => {
       submitBtn.disabled = true;
       submitSpan.innerHTML = 'Skickar förfrågan...';
 
-      // Mock database sync / email sending animation
-      setTimeout(() => {
-        bookingForm.classList.add('hidden');
-        successMessage.classList.remove('hidden');
+      // Gather form fields
+      const name = document.getElementById('formName').value;
+      const school = document.getElementById('formSchool').value;
+      const email = document.getElementById('formEmail').value;
+      const phone = document.getElementById('formPhone').value || 'Ej angivet';
+      const formatSelect = document.getElementById('formFormat');
+      const format = formatSelect.options[formatSelect.selectedIndex].text;
+      const message = document.getElementById('formMessage').value || 'Inget meddelande angivet';
+      const honey = bookingForm.querySelector('input[name="_honey"]')?.value || '';
+
+      const formData = {
+        name: name,
+        school: school,
+        email: email,
+        phone: phone,
+        format: format,
+        message: message,
+        _honey: honey,
+        _subject: `Ny bokningsförfrågan från ${name} (${school})`
+      };
+
+      // Submit via FormSubmit AJAX API
+      fetch('https://formsubmit.co/ajax/rasmuswahlgren.msc@gmail.com', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify(formData)
+      })
+      .then(response => response.json())
+      .then(data => {
+        if (data.success === "true" || data.success === true) {
+          bookingForm.classList.add('hidden');
+          successMessage.classList.remove('hidden');
+        } else {
+          alert('Det uppstod ett fel vid inskickandet. Vänligen kontakta mig direkt på rasmuswahlgren.msc@gmail.com');
+        }
+      })
+      .catch(error => {
+        console.error('Error submitting form:', error);
+        alert('Det uppstod ett nätverksfel. Vänligen kontakta mig direkt på rasmuswahlgren.msc@gmail.com');
+      })
+      .finally(() => {
         submitBtn.disabled = false;
         submitSpan.innerHTML = originalText;
-      }, 1200);
+      });
     });
 
     if (btnResetForm) {
