@@ -614,7 +614,7 @@ nav {
 .hero-description {
   font-size: 16px;
   line-height: 1.8;
-  color: rgba(240, 237, 230, 0.75);
+  color: var(--text-p);
   margin-bottom: 40px;
   max-width: 540px;
 }
@@ -814,7 +814,7 @@ nav {
 .card-explanation {
   font-size: 13px;
   line-height: 1.6;
-  color: rgba(240, 237, 230, 0.65);
+  color: var(--text-muted);
   font-weight: 300;
 }
 
@@ -920,7 +920,7 @@ nav {
 
 .brand-names {
   font-size: 12px;
-  color: rgba(240, 237, 230, 0.7);
+  color: var(--text-muted);
   font-weight: 300;
   line-height: 1.5;
 }
@@ -988,7 +988,7 @@ nav {
 .timeline-text {
   font-size: 13.5px;
   line-height: 1.7;
-  color: rgba(240, 237, 230, 0.7);
+  color: var(--text-muted);
   font-weight: 300;
 }
 
@@ -1068,7 +1068,7 @@ nav {
 .format-description {
   font-size: 13px;
   line-height: 1.6;
-  color: rgba(240, 237, 230, 0.7);
+  color: var(--text-muted);
   font-weight: 300;
 }
 
@@ -1484,7 +1484,7 @@ footer {
 
 .footer-bottom p {
   font-size: 11px;
-  color: rgba(240, 237, 230, 0.3);
+  color: var(--text-muted-ultra);
 }
 
 /* RESPONSIVE DESIGN BREAKPOINTS */
