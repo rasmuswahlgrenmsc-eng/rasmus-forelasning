@@ -342,9 +342,13 @@
         <h2 class="section-title text-center">Boka föreläsning</h2>
         <p class="section-desc text-center">Fyll i era uppgifter så återkommer jag med förslag på datum och upplägg för er skola.</p>
 
-        <form id="bookingForm" class="styled-form">
+        <form id="bookingForm" class="styled-form" action="https://formsubmit.co/rasmuswahlgren.msc@gmail.com" method="POST">
           <!-- Spam prevention honeypot -->
           <input type="text" name="_honey" style="display:none">
+          <!-- Redirect back after submission -->
+          <input type="hidden" name="_next" value="https://rasmus-forelasning.vercel.app?success=true#booking">
+          <!-- Disable captcha for instant redirect -->
+          <input type="hidden" name="_captcha" value="false">
           <div class="form-row-2">
             <div class="form-group">
               <input type="text" id="formName" name="name" required placeholder=" ">
