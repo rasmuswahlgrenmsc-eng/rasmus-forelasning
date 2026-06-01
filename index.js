@@ -146,37 +146,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // --- BOOKING FORM REDIRECT LOGIC ---
-  const bookingForm = document.getElementById('bookingForm');
-  const successMessage = document.getElementById('successMessage');
-  const btnResetForm = document.getElementById('btnResetForm');
 
-  // Check if page was loaded after a successful submission redirect
-  const urlParams = new URLSearchParams(window.location.search);
-  if (urlParams.get('success') === 'true') {
-    if (bookingForm && successMessage) {
-      bookingForm.classList.add('hidden');
-      successMessage.classList.remove('hidden');
-    }
-  }
-
-  // Handle submit animation / text change before native post redirect
-  if (bookingForm) {
-    bookingForm.addEventListener('submit', () => {
-      const submitBtn = bookingForm.querySelector('button[type="submit"]');
-      const submitSpan = submitBtn.querySelector('span');
-      if (submitBtn && submitSpan) {
-        submitBtn.disabled = true;
-        submitSpan.innerHTML = 'Skickar förfrågan...';
-      }
-    });
-  }
-
-  if (btnResetForm) {
-    btnResetForm.addEventListener('click', () => {
-      // Redirect back to clean URL without success query param
-      window.location.href = window.location.pathname + '#booking';
-    });
-  }
 
 });
