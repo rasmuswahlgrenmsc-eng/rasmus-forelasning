@@ -137,39 +137,14 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // --- TIKTOK LAZY HYBRID EMBEDDING ---
-  const clipCards = document.querySelectorAll('.clip-card');
-  clipCards.forEach(card => {
-    card.addEventListener('click', function() {
-      const videoId = this.getAttribute('data-video-id');
-      const mediaContainer = this.querySelector('.clip-media');
-      
-      if (videoId && mediaContainer) {
-        // Prevent duplicate iframe attachments
-        if (this.querySelector('iframe')) return;
-        
-        const iframe = document.createElement('iframe');
-        iframe.setAttribute('src', `https://www.tiktok.com/embed/v2/${videoId}`);
-        iframe.setAttribute('allow', 'autoplay; encrypted-media; fullscreen');
-        iframe.setAttribute('scrolling', 'no');
-        iframe.style.width = '100%';
-        iframe.style.height = '100%';
-        iframe.style.border = 'none';
-        iframe.style.position = 'absolute';
-        iframe.style.top = '0';
-        iframe.style.left = '0';
-        iframe.style.zIndex = '5';
-        
-        mediaContainer.appendChild(iframe);
-        
-        // Hide initial overlay elements
-        const playBtn = mediaContainer.querySelector('.btn-play-circle');
-        const stats = mediaContainer.querySelector('.clip-stats');
-        if (playBtn) playBtn.style.display = 'none';
-        if (stats) stats.style.display = 'none';
-      }
+  // --- THEME SWAPPER (LIGHT / DARK) ---
+  const themeSwitch = document.getElementById('themeSwitch');
+  if (themeSwitch) {
+    themeSwitch.addEventListener('click', () => {
+      const isDark = document.documentElement.classList.toggle('dark-theme');
+      localStorage.setItem('theme', isDark ? 'dark' : 'light');
     });
-  });
+  }
 
   // --- BOOKING FORM SUMMIT ANIMATION ---
   const bookingForm = document.getElementById('bookingForm');
