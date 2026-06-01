@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rasmus Wahlgren — Musikproducent &amp; Föreläsare</title>
+  <meta name="description" content="Billboard-listad musikproducent och föreläsare. Inspirerande föreläsningar och live-workshops om musikproduktion, låtskrivande och entreprenörskap för svenska skolor.">
+  
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Righteous&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress-container">
+    <div class="scroll-progress-bar" id="progressBar"></div>
+  </div>
+
+  <!-- Background Glowing Orbs -->
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+  <div class="bg-glow bg-glow-3"></div>
+
+  <!-- TOP BAR -->
+  <div class="top-stripe">
+    <div class="top-stripe-content">
+      <span>Möjlighet till Skapande Skola-finansiering</span>
+      <span class="pulse-dot"></span>
+      <span>Föreläsningar i hela Sverige</span>
+    </div>
+  </div>
+
+  <!-- FIXED HEADER / NAVIGATION -->
+  <header id="siteHeader">
+    <div class="header-container">
+      <a href="#" class="brand-logo">
+        <span class="logo-text">RW</span>
+        <span class="logo-sub">PRODUCTIONS</span>
+      </a>
+      
+      <nav id="mainNav">
+        <a href="#about" class="nav-link">Om mig</a>
+        <a href="#stats" class="nav-link">Meriter</a>
+        <a href="#lecture" class="nav-link">Föreläsningar</a>
+        <a href="#tiktok" class="nav-link">TikTok</a>
+        <a href="#booking" class="btn-cta">Boka Föreläsning</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Öppna meny">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="about" class="hero-section">
+    <div class="container hero-container">
+      <div class="hero-content scroll-reveal">
+        <div class="badge-premium">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+          </svg>
+          GÄSTFÖRELÄSARE &amp; PRODUCENT
+        </div>
+        <h1 class="hero-headline">Rasmus<br><span class="highlight-gold">Wahlgren</span></h1>
+        <p class="hero-subheading">Musikproducent · Artist · Låtskrivare</p>
+        
+        <div class="hero-description">
+          <p>Med sex år i den svenska och internationella musikbranschen delar Rasmus med sig av hur det verkligen ser ut bakom kulisserna — från första idén i studion till en placering på Billboard-listan i USA.</p>
+        </div>
+
+        <div class="hero-buttons">
+          <a href="#lecture" class="btn btn-gold">
+            Utforska Föreläsningar
+            <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <a href="#booking" class="btn btn-dark">Skicka Förfrågan</a>
+        </div>
+      </div>
+
+      <div class="hero-visual scroll-reveal delay-200">
+        <div class="hero-image-frame">
+          <img src="profile.jpg" alt="Rasmus Wahlgren" class="hero-image">
+          <div class="frame-glow"></div>
+          <div class="image-overlay"></div>
+          
+          <!-- Floating Wave Visualizer -->
+          <div class="mini-visualizer">
+            <span class="bar-vis"></span>
+            <span class="bar-vis"></span>
+            <span class="bar-vis"></span>
+            <span class="bar-vis"></span>
+            <span class="bar-vis"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BENTO GRID -->
+  <section id="stats" class="stats-section">
+    <div class="container">
+      <div class="section-header scroll-reveal">
+        <span class="label-accent">MERITER &amp; RÄCKVIDD</span>
+        <h2 class="section-title">Branschinflytande i Siffror</h2>
+        <div class="section-line"></div>
+      </div>
+
+      <div class="bento-layout">
+        <!-- Card 1: Streams (Large Accent) -->
+        <div class="bento-card card-streams scroll-reveal">
+          <div class="card-glow-layer"></div>
+          <div class="card-header-icon">
+            <!-- Music Wave SVG -->
+            <svg class="bento-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M9 18V5l12-2v13"></path>
+              <circle cx="6" cy="18" r="3"></circle>
+              <circle cx="18" cy="16" r="3"></circle>
+            </svg>
+            <span class="stat-category">Streams</span>
+          </div>
+          <div class="stat-main">
+            <span class="stat-number"><span class="counter" data-target="50">0</span>M+</span>
+            <span class="stat-label">Globala Spelningar</span>
+          </div>
+          <p class="card-explanation">Musikproduktioner och låtskrivande släppt på Spotify, Apple Music och internationella plattformar.</p>
+        </div>
+
+        <!-- Card 2: Billboard (Tall Gold) -->
+        <div class="bento-card card-billboard scroll-reveal delay-100">
+          <div class="card-glow-layer"></div>
+          <div class="card-header-icon">
+            <!-- Trophy SVG -->
+            <svg class="bento-icon gold-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+              <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+              <path d="M4 22h16"></path>
+              <path d="M10 14.66V17c0 .55-.45 1-1 1H4v2h16v-2h-5c-.55 0-1-.45-1-1v-2.34"></path>
+              <path d="M12 2a6 6 0 0 1 6 6v3.5a6 6 0 0 1-6 6 6 6 0 0 1-6-6V8a6 6 0 0 1 6-6z"></path>
+            </svg>
+            <span class="stat-category gold-label">Billboard</span>
+          </div>
+          <div class="stat-main">
+            <span class="stat-number font-righteous">#<span class="counter" data-target="12">0</span></span>
+            <span class="stat-label gold-light-label">USA Billboard Hot 100</span>
+          </div>
+          <p class="card-explanation">Officiell placering på den prestigefyllda amerikanska Billboard-listan samt flera topp 100-låtar på Sverigetopplistan.</p>
+        </div>
+
+        <!-- Card 3: TikTok Stats (Wide Grid) -->
+        <div class="bento-card card-tiktok scroll-reveal delay-200">
+          <div class="card-glow-layer"></div>
+          <div class="card-header-icon">
+            <!-- Social SVG -->
+            <svg class="bento-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span class="stat-category">TikTok Räckvidd</span>
+          </div>
+          <div class="tiktok-metric-row">
+            <div class="metric-box">
+              <span class="metric-val"><span class="counter" data-target="1.5">0</span>M+</span>
+              <span class="metric-lbl">Visningar</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-val"><span class="counter" data-target="19.5">0</span>k+</span>
+              <span class="metric-lbl">Likes</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-val"><span class="counter" data-target="1.8">0</span>k+</span>
+              <span class="metric-lbl">Följare</span>
+            </div>
+          </div>
+          <div class="tiktok-handles">
+            <div class="handle-chip">
+              <span class="handle-name">@rexwarrren</span>
+              <span class="handle-tag">Artist</span>
+            </div>
+            <div class="handle-chip">
+              <span class="handle-name">@bywarren</span>
+              <span class="handle-tag">Producent</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: Collaborations (Compact List) -->
+        <div class="bento-card card-collaborations scroll-reveal delay-300">
+          <div class="card-glow-layer"></div>
+          <div class="card-header-icon">
+            <!-- Handshake SVG -->
+            <svg class="bento-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span class="stat-category">Samarbeten</span>
+          </div>
+          <div class="brands-grid">
+            <div class="brand-item">
+              <span class="brand-title">Svenska Artister</span>
+              <span class="brand-names">Victor Leksell · Norlie &amp; KKV · Newkid</span>
+            </div>
+            <div class="brand-item">
+              <span class="brand-title">Internationella</span>
+              <span class="brand-names">Lil Mosey · Toosi · Myles Lloyd</span>
+            </div>
+            <div class="brand-item">
+              <span class="brand-title">Skivbolag</span>
+              <span class="brand-names">Warner Music · Sony Music · Universal Music</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LECTURE TOPICS & FORMATS -->
+  <section id="lecture" class="lecture-section">
+    <div class="container">
+      <div class="section-header scroll-reveal text-center">
+        <span class="label-accent">FÖRELÄSNINGEN</span>
+        <h2 class="section-title">Inspirera Nästa Generation</h2>
+        <div class="section-line margin-auto"></div>
+      </div>
+
+      <div class="lecture-flex">
+        <!-- Left: Topics Timeline -->
+        <div class="lecture-topics scroll-reveal">
+          <h3 class="lecture-subtitle">Vad föreläsningen tar upp</h3>
+          
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <h4 class="timeline-title">Från Idé till Billboard</h4>
+              <p class="timeline-text">Hur en professionell studiosession går till, från första ackordet och låtskrivandet till mixning och färdig hitlåt.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <h4 class="timeline-title">Musikproducentens Roll</h4>
+              <p class="timeline-text">En inblick i producentens vardag, verktyg (Logic/Ableton) och den kreativa arbetsprocessen bakom kulisserna.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <h4 class="timeline-title">Branschen &amp; Nätverkande</h4>
+              <p class="timeline-text">Hur man bygger nätverk, pitchar sina låtar till skivbolag och tar sig fram som entreprenör i dagens musikbransch.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <h4 class="timeline-title">Frågestund &amp; Q&amp;A</h4>
+              <p class="timeline-text">Eleverna får ställa sina egna frågor direkt, oavsett om det handlar om produktionstips eller branschen.</p>
+            </div>
+          </div>
+
+          <div class="målgrupp-box">
+            <span class="målgrupp-title">Passar perfekt för:</span>
+            <div class="målgrupp-tags">
+              <span class="tag-estet">Gymnasieskolor (Estet/Musik)</span>
+              <span class="tag-estet">Folkhögskolor</span>
+              <span class="tag-estet">Kulturskolor</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Formats -->
+        <div class="lecture-formats scroll-reveal delay-200">
+          <h3 class="lecture-subtitle">Välj Format</h3>
+
+          <!-- Format Card 1 -->
+          <div class="format-card">
+            <div class="format-meta">
+              <h4 class="format-title">1. Föreläsning</h4>
+              <span class="format-time">45–60 min</span>
+            </div>
+            <p class="format-description">Det klassiska upplägget. Berättelser från branschen, hur hits skapas och värdefulla entreprenörstips kombinerat med öppen frågestund.</p>
+          </div>
+
+          <!-- Format Card 2 (Active/Highlight) -->
+          <div class="format-card card-premium-format">
+            <div class="format-badge-label">MEST POPULÄR</div>
+            <div class="format-meta">
+              <h4 class="format-title">2. Föreläsning + Live Workshop</h4>
+              <span class="format-time">90–120 min</span>
+            </div>
+            <p class="format-description">Det mest interaktiva formatet. Vi öppnar projektfiler till kända Billboard-låtar och producerar en beat live tillsammans med eleverna på plats.</p>
+          </div>
+
+          <div class="price-box">
+            <div class="price-row">
+              <span class="price-lbl">Arvode</span>
+              <span class="price-val">Enligt överenskommelse <br><small style="color:var(--text-muted);">(Skapande skola-kompatibelt)</small></span>
+            </div>
+            <div class="price-row">
+              <span class="price-lbl">Plats</span>
+              <span class="price-val">Er skola, hela Sverige</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIKTOK HIGHLIGHTS -->
+  <section id="tiktok" class="tiktok-section">
+    <div class="container">
+      <div class="section-header scroll-reveal text-center">
+        <span class="label-accent">TIKTOK HIGHLIGHTS</span>
+        <h2 class="section-title">Video Clips &amp; Produktioner</h2>
+        <p class="section-desc">Klicka på ett klipp för att visa videospelaren direkt på sidan.</p>
+      </div>
+
+      <div class="clip-grid">
+        <!-- Clip 1 -->
+        <div class="clip-card scroll-reveal" data-video-id="7381923370922806560">
+          <div class="clip-media" style="background-image: linear-gradient(to bottom, rgba(13,13,13,0.2), rgba(13,13,13,0.8)), url('https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?q=80&w=600&auto=format&fit=crop');">
+            <div class="btn-play-circle">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+            </div>
+            <div class="clip-stats">
+              <span class="clip-stat-item">
+                <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+                303.8k
+              </span>
+              <span class="clip-stat-item">
+                <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+                3.2k
+              </span>
+            </div>
+          </div>
+          <div class="clip-content">
+            <span class="clip-author">@rexwarrren</span>
+            <h4 class="clip-title">"just say that u STILLLLLLL"</h4>
+          </div>
+        </div>
+
+        <!-- Clip 2 -->
+        <div class="clip-card scroll-reveal delay-100" data-video-id="7362222966735670561">
+          <div class="clip-media" style="background-image: linear-gradient(to bottom, rgba(13,13,13,0.2), rgba(13,13,13,0.8)), url('https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=600&auto=format&fit=crop');">
+            <div class="btn-play-circle">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+            </div>
+            <div class="clip-stats">
+              <span class="clip-stat-item">
+                <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+                227.9k
+              </span>
+              <span class="clip-stat-item">
+                <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+                363
+              </span>
+            </div>
+          </div>
+          <div class="clip-content">
+            <span class="clip-author">@rexwarrren</span>
+            <h4 class="clip-title">"hello tiktok i dropped a song today..."</h4>
+          </div>
+        </div>
+
+        <!-- Clip 3 -->
+        <div class="clip-card scroll-reveal delay-200" data-video-id="7627068747504766230">
+          <div class="clip-media" style="background-image: linear-gradient(to bottom, rgba(13,13,13,0.2), rgba(13,13,13,0.8)), url('https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=600&auto=format&fit=crop');">
+            <div class="btn-play-circle">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+            </div>
+            <div class="clip-stats">
+              <span class="clip-stat-item">
+                <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+                15.9k
+              </span>
+              <span class="clip-stat-item">
+                <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+                1.0k
+              </span>
+            </div>
+          </div>
+          <div class="clip-content">
+            <span class="clip-author">@bywarren</span>
+            <h4 class="clip-title">"PACKS IN BIO! #producertok..."</h4>
+          </div>
+        </div>
+
+        <!-- Clip 4 -->
+        <div class="clip-card scroll-reveal delay-300" data-video-id="7598998874845400342">
+          <div class="clip-media" style="background-image: linear-gradient(to bottom, rgba(13,13,13,0.2), rgba(13,13,13,0.8)), url('https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?q=80&w=600&auto=format&fit=crop');">
+            <div class="btn-play-circle">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+            </div>
+            <div class="clip-stats">
+              <span class="clip-stat-item">
+                <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+                12.0k
+              </span>
+              <span class="clip-stat-item">
+                <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+                763
+              </span>
+            </div>
+          </div>
+          <div class="clip-content">
+            <span class="clip-author">@bywarren</span>
+            <h4 class="clip-title">"FLIP THIS VOCAL #samplethis..."</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING SECTION -->
+  <section id="booking" class="booking-section">
+    <div class="container">
+      <div class="form-wrapper scroll-reveal">
+        <span class="label-accent text-center block">BOKNING &amp; INTRESSE</span>
+        <h2 class="section-title text-center">Boka föreläsning</h2>
+        <p class="section-desc text-center">Fyll i era uppgifter så återkommer jag med förslag på datum och upplägg för er skola.</p>
+
+        <form id="bookingForm" class="styled-form">
+          <div class="form-row-2">
+            <div class="form-group">
+              <input type="text" id="formName" name="name" required placeholder=" ">
+              <label for="formName">Ditt namn *</label>
+            </div>
+            <div class="form-group">
+              <input type="text" id="formSchool" name="school" required placeholder=" ">
+              <label for="formSchool">Skola / Organisation *</label>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <input type="email" id="formEmail" name="email" required placeholder=" ">
+              <label for="formEmail">E-postadress *</label>
+            </div>
+            <div class="form-group">
+              <input type="tel" id="formPhone" name="phone" placeholder=" ">
+              <label for="formPhone">Telefonnummer</label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <select id="formFormat" name="format" required>
+              <option value="" disabled selected hidden></option>
+              <option value="forelasning">Standard Föreläsning (45–60 min)</option>
+              <option value="workshop">Föreläsning + Live Workshop (90–120 min)</option>
+              <option value="custom">Anpassat upplägg (t.ex. digitalt)</option>
+            </select>
+            <label for="formFormat" class="select-label">Önskat Format *</label>
+          </div>
+
+          <div class="form-group">
+            <textarea id="formMessage" name="message" rows="4" placeholder=" "></textarea>
+            <label for="formMessage">Önskat datum, antal klasser eller andra tankar</label>
+          </div>
+
+          <button type="submit" class="btn-submit">
+            <span>Skicka Intresseanmälan</span>
+            <svg class="submit-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </form>
+
+        <div id="successMessage" class="success-alert hidden">
+          <div class="success-check">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </div>
+          <h3>Tack för din förfrågan!</h3>
+          <p>Mottaget. Jag återkommer till dig inom kort via e-post eller telefon för att bekräfta detaljerna.</p>
+          <button id="btnResetForm" class="btn-reset">Skicka en till förfrågan</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="footer-logo">RW</span>
+        <p class="footer-description">Rasmus Wahlgren. Producerar musik globalt och föreläser på skolor över hela Sverige för att inspirera framtida talanger.</p>
+      </div>
+
+      <div class="footer-links-grid">
+        <div class="footer-col">
+          <h4 class="footer-heading">Kontakt</h4>
+          <p class="footer-contact-link">
+            <a href="mailto:rasmuswahlgren.msc@gmail.com">rasmuswahlgren.msc@gmail.com</a>
+          </p>
+          <p class="footer-contact-link">
+            <a href="tel:0736593945">073-659 39 45</a>
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4 class="footer-heading">Följ</h4>
+          <div class="footer-social-links">
+            <a href="https://instagram.com/rexwarrren" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.tiktok.com/@rexwarrren" target="_blank" rel="noopener">TikTok @rexwarrren</a>
+            <a href="https://www.tiktok.com/@bywarren" target="_blank" rel="noopener">TikTok @bywarren</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Rasmus Wahlgren. Alla rättigheter reserverade.</p>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
